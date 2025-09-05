@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">PruebaTecnicaPegasus</string>
+    <string name="center">Centrar ubicacion</string>
+    <string name="start">Empezar recorrido</string>
+    <string name="ok">Entendido</string>
+    <string name="instructions">Instrucciones</string>
+    <string name="instructions_text">Añade puntos en el mapa antes de iniciar el recorrido</string>
+    <string name="rules">Selecciona al menos 1 destino</string>
+    <string name="error">No se pudo calcular ruta</string>
+    <string name="reset">Reiniciar</string>
+    <string name="location_error">Ubicación no disponible aún</string>
+</resources>
